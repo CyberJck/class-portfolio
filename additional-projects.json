@@ -52,5 +52,17 @@
     "openInNewTab": true,
     "source": "https://cyberjck.github.io/firefly-sam-3d-window/",
     "remote": true
+  },
+  {
+    "title": "Organic Wearables Studio",
+    "original": "Organic Wearables Studio",
+    "medium": "threejs",
+    "type": "PROCEDURAL DESIGN RESEARCH",
+    "description": "An interactive research prototype for turning hand-drawn curves into editable 3D wearables. In one browser study, a sketch generated two through-openings that survived moving and rebuilding the sketch, then adding a stroke from a side view.",
+    "instructions": "Start with Ribbon Study. Drag to orbit, use Shift-drag to select guides, or press D to draw a sketch. Snap a stroke to an existing curve and choose Generate from sketch to build editable geometry.",
+    "image": "organic-wearables.webp",
+    "openInNewTab": true,
+    "source": "https://cyberjck.github.io/class-portfolio/organic-wearables.html?study=ribbon",
+    "remote": true
   }
 ]
